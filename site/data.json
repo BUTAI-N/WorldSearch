@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:13:56.866Z",
+  "generatedAt": "2026-12-14T09:20:00.624Z",
   "count": 66,
   "worlds": [
     {
@@ -409,10 +409,10 @@
     },
     {
       "id": "wrld_b2d24c29-1ded-4990-a90d-dd6dcc440300",
-      "name": "Japan Shrine［autumn］",
+      "name": "Japan Shrine［winter］",
       "url": "https://vrchat.com/home/world/wrld_b2d24c29-1ded-4990-a90d-dd6dcc440300",
-      "thumb": "https://api.vrchat.cloud/api/1/image/file_af3b84ca-d786-4c89-a792-ad848440264b/118/256",
-      "image": "https://api.vrchat.cloud/api/1/file/file_af3b84ca-d786-4c89-a792-ad848440264b/118/file",
+      "thumb": "https://api.vrchat.cloud/api/1/image/file_af3b84ca-d786-4c89-a792-ad848440264b/119/256",
+      "image": "https://api.vrchat.cloud/api/1/file/file_af3b84ca-d786-4c89-a792-ad848440264b/119/file",
       "author": "RootGentle",
       "authorId": "usr_41b1d197-bdc8-442f-8f8a-5b2adc3fa973",
       "season": "季節により変化",
@@ -1350,8 +1350,8 @@
       "id": "wrld_0c1b2fbd-3580-4992-a7db-8acf19b94297",
       "name": "Miller's Planet",
       "url": "https://vrchat.com/home/world/wrld_0c1b2fbd-3580-4992-a7db-8acf19b94297",
-      "thumb": "https://api.vrchat.cloud/api/1/image/file_53e209b4-234c-4fa7-af52-ea638132647e/4/256",
-      "image": "https://api.vrchat.cloud/api/1/file/file_53e209b4-234c-4fa7-af52-ea638132647e/4/file",
+      "thumb": "https://api.vrchat.cloud/api/1/image/file_53e209b4-234c-4fa7-af52-ea638132647e/5/256",
+      "image": "https://api.vrchat.cloud/api/1/file/file_53e209b4-234c-4fa7-af52-ea638132647e/5/file",
       "author": "E ve_",
       "authorId": "usr_085d5920-14cb-415c-a02c-e5ec0ddeb316",
       "season": "季節性なし",
@@ -1394,8 +1394,8 @@
       "id": "wrld_c23e933e-ff89-41dc-8478-22de4c6bb6e0",
       "name": "UP ASMR",
       "url": "https://vrchat.com/home/world/wrld_c23e933e-ff89-41dc-8478-22de4c6bb6e0",
-      "thumb": "https://api.vrchat.cloud/api/1/image/file_5af3c6b6-9229-4227-827f-9e3783f59c91/2/256",
-      "image": "https://api.vrchat.cloud/api/1/file/file_5af3c6b6-9229-4227-827f-9e3783f59c91/2/file",
+      "thumb": "https://api.vrchat.cloud/api/1/image/file_5af3c6b6-9229-4227-827f-9e3783f59c91/3/256",
+      "image": "https://api.vrchat.cloud/api/1/file/file_5af3c6b6-9229-4227-827f-9e3783f59c91/3/file",
       "author": "Ectique",
       "authorId": "usr_dadf89bc-a180-433d-befe-aec2ecefaf10",
       "season": "季節性なし",
