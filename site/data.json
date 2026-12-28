@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:09:42.633Z",
+  "generatedAt": "2026-12-28T00:34:20.701Z",
   "count": 66,
   "worlds": [
     {
@@ -70,8 +70,8 @@
       "id": "wrld_d048292b-42ad-4204-9372-0103d9a46f71",
       "name": "Gion Street - 祇園通り日本",
       "url": "https://vrchat.com/home/world/wrld_d048292b-42ad-4204-9372-0103d9a46f71",
-      "thumb": "https://api.vrchat.cloud/api/1/image/file_862a00d2-1f1e-4492-9c46-5f0a7be67ec0/7/256",
-      "image": "https://api.vrchat.cloud/api/1/file/file_862a00d2-1f1e-4492-9c46-5f0a7be67ec0/7/file",
+      "thumb": "https://api.vrchat.cloud/api/1/image/file_862a00d2-1f1e-4492-9c46-5f0a7be67ec0/8/256",
+      "image": "https://api.vrchat.cloud/api/1/file/file_862a00d2-1f1e-4492-9c46-5f0a7be67ec0/8/file",
       "author": "Fins",
       "authorId": "usr_a8872176-3cd9-48e3-a402-46f1e15092a3",
       "season": "春",
@@ -411,8 +411,8 @@
       "id": "wrld_b2d24c29-1ded-4990-a90d-dd6dcc440300",
       "name": "Japan Shrine［winter］",
       "url": "https://vrchat.com/home/world/wrld_b2d24c29-1ded-4990-a90d-dd6dcc440300",
-      "thumb": "https://api.vrchat.cloud/api/1/image/file_af3b84ca-d786-4c89-a792-ad848440264b/119/256",
-      "image": "https://api.vrchat.cloud/api/1/file/file_af3b84ca-d786-4c89-a792-ad848440264b/119/file",
+      "thumb": "https://api.vrchat.cloud/api/1/image/file_af3b84ca-d786-4c89-a792-ad848440264b/120/256",
+      "image": "https://api.vrchat.cloud/api/1/file/file_af3b84ca-d786-4c89-a792-ad848440264b/120/file",
       "author": "RootGentle",
       "authorId": "usr_41b1d197-bdc8-442f-8f8a-5b2adc3fa973",
       "season": "季節により変化",
